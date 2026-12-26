@@ -35,7 +35,7 @@
 
 ### 팀 프로젝트
 
-- [AI 홈트레이닝](https://github.com/2nan22/ai-home-training) (2021)
+- [AI 홈트레이닝](https://github.com/2nan22/2021-kfq-ai-home-training) (2021)
   - 웹캠으로 스쿼트 자세를 인식해 전문가 자세와 비교하는 웹 서비스
 
 <sub>회사에서 만든 코드는 공개하지 않습니다.</sub>
