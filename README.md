@@ -18,15 +18,13 @@
 
 ### 프로젝트
 
-- **개인**
-  - [먹킷](https://mukeat.com)
-    - 아는 사람이 고른 맛집 리스트를 받아 내 지도에 모으는 웹 서비스
-  - [Peekaboss](https://github.com/2nan22/peekaboss-releases)
-    - AI 에이전트가 직원으로 출근하는 데스크톱 앱 (맥, 윈도우 베타)
-- **팀** (2021, 빅데이터 개발자 양성 과정)
-  - [AI 홈트레이닝](https://github.com/2nan22/ai-home-training)
-    - 웹캠으로 스쿼트 자세를 인식해 전문가 자세와 비교하는 웹 서비스
-  - [서울시 아파트 가격 분석](https://github.com/2nan22/seoul-apartment-price-analysis)
-    - 실거래가에 영향을 주는 요인을 찾은 머신러닝 분석
+- [Peekaboss](https://github.com/2nan22/peekaboss-releases)
+  - AI 에이전트가 직원으로 출근하는 데스크톱 앱 (맥, 윈도우 베타)
+- [먹킷](https://mukeat.com)
+  - 아는 사람이 고른 맛집 리스트를 받아 내 지도에 모으는 웹 서비스
+- [AI 홈트레이닝](https://github.com/2nan22/ai-home-training) (2021, 팀 프로젝트)
+  - 웹캠으로 스쿼트 자세를 인식해 전문가 자세와 비교하는 웹 서비스
+- [서울시 아파트 가격 분석](https://github.com/2nan22/seoul-apartment-price-analysis) (2021, 팀 프로젝트)
+  - 실거래가에 영향을 주는 요인을 찾은 머신러닝 분석
 
 <sub>회사에서 만든 코드는 공개하지 않습니다.</sub>
