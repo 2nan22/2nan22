@@ -24,6 +24,14 @@
   - 아는 사람이 고른 맛집 리스트를 받아 내 지도에 모으는 웹 서비스
 - TikiTaka
   - 풋살 일정과 참석, 경기 기록을 관리하는 웹 앱
+- [ORNEO](https://github.com/2nan22/2026-orneo-life-dashboard)
+  - 목표와 의사결정 기록, 금융 정보를 함께 관리하는 웹 서비스
+- [Voicelog](https://github.com/2nan22/2026-voicelog-voice-diary-app)
+  - 말로 남긴 일기를 스마트폰 안에서 AI로 정리하는 Android 앱
+- [뉴스 분석 에이전트](https://github.com/2nan22/2026-ai-news-agents)
+  - 산업별 뉴스를 모아 시장 분석 보고서를 쓰는 프로그램
+- [AI Path](https://github.com/2nan22/2026-ai-learning-roadmap)
+  - 직무와 숙련도에 맞춰 학습 로드맵을 만드는 웹 앱
 
 ### 팀 프로젝트
 
